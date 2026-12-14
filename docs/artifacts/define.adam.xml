@@ -1,0 +1,2891 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+  <?xml-stylesheet type="text/xsl" href="define2-0-0.xsl"?>
+    <!-- ************************************************************* -->
+    <!-- File: define.xml                                              -->
+    <!-- Date: 14December2026                                                   -->
+    <!-- Description: Define.xml file for DEFINEADAM                       -->
+    <!-- Created by the defineR package                                -->
+    <!-- ************************************************************* -->
+    <ODM
+  xmlns="http://www.cdisc.org/ns/odm/v1.3"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:def="http://www.cdisc.org/ns/def/v2.0"
+  ODMVersion="1.3.2"
+  xmlns:arm="http://www.cdisc.org/ns/arm/v1.0"
+  FileOID="DEFINEADAM"
+  FileType="Snapshot"
+  CreationDateTime="2026-12-14T11:28:30">
+    <Study OID="CDISCPILOT01">
+    <GlobalVariables>
+    <StudyName>CDISC Pilot with Oncology Example Domains</StudyName>
+    <StudyDescription>Illustrative ADaM data derived from public CDISC pilot data and pharmaversesdtm oncology response domains; not a cancer efficacy study.</StudyDescription>
+    <ProtocolName>CDISC-PILOT01-DEMO</ProtocolName>
+    </GlobalVariables>
+    <MetaDataVersion OID="CDISC.ADaM-IG.1.0"
+  Name="CDISC Pilot with Oncology Example Domains, ADaM Data Definitions"
+  Description="CDISC Pilot with Oncology Example Domains, ADaM Data Definitions"
+  def:DefineVersion="2.0.0"
+  def:StandardName="ADaM-IG"
+  def:StandardVersion="1.3">
+
+  <!-- ******************************************* -->
+  <!-- VALUE LEVEL LIST DEFINITION INFORMATION  ** -->
+  <!-- ******************************************* -->
+
+<def:ValueListDef OID="VL.ADRS.AVAL">
+<ItemRef ItemOID="IT.ADRS.AVAL.BOR"
+  OrderNumber="1"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.BOR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.CBOR"
+  OrderNumber="2"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.CBOR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.CRSP"
+  OrderNumber="3"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.CRSP"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.DEATH"
+  OrderNumber="4"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.DEATH"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.LSTA"
+  OrderNumber="5"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.LSTA"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.MDIS"
+  OrderNumber="6"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.MDIS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.OVR"
+  OrderNumber="7"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.OVR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.PD"
+  OrderNumber="8"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.PD"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVAL.RSP"
+  OrderNumber="9"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVAL.RSP"/>
+
+</ItemRef>
+ </def:ValueListDef>
+
+<def:ValueListDef OID="VL.ADTTE.AVAL">
+<ItemRef ItemOID="IT.ADTTE.AVAL.OS"
+  OrderNumber="1"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVAL.OS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADTTE.AVAL.PFS"
+  OrderNumber="2"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVAL.PFS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADTTE.AVAL.DOR"
+  OrderNumber="3"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVAL.DOR"/>
+
+</ItemRef>
+ </def:ValueListDef>
+
+<def:ValueListDef OID="VL.ADRS.AVALC">
+<ItemRef ItemOID="IT.ADRS.AVALC.BOR"
+  OrderNumber="1"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.BOR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.CBOR"
+  OrderNumber="2"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.CBOR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.CRSP"
+  OrderNumber="3"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.CRSP"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.DEATH"
+  OrderNumber="4"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.DEATH"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.LSTA"
+  OrderNumber="5"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.LSTA"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.MDIS"
+  OrderNumber="6"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.MDIS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.OVR"
+  OrderNumber="7"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.OVR"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.PD"
+  OrderNumber="8"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.PD"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADRS.AVALC.RSP"
+  OrderNumber="9"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADRS">
+  <def:WhereClauseRef WhereClauseOID="WC.ADRS.AVALC.RSP"/>
+
+</ItemRef>
+ </def:ValueListDef>
+
+<def:ValueListDef OID="VL.ADTTE.AVALU">
+<ItemRef ItemOID="IT.ADTTE.AVALU.OS"
+  OrderNumber="1"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVALU.OS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADTTE.AVALU.PFS"
+  OrderNumber="2"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVALU.PFS"/>
+
+</ItemRef>
+<ItemRef ItemOID="IT.ADTTE.AVALU.DOR"
+  OrderNumber="3"
+  Mandatory="No"
+
+  MethodOID="MT.METHOD_ADTTE">
+  <def:WhereClauseRef WhereClauseOID="WC.ADTTE.AVALU.DOR"/>
+
+</ItemRef>
+ </def:ValueListDef>
+
+
+  <!-- ****************************************************************** -->
+  <!-- WhereClause Definitions Used/Referenced in Value List Definitions) -->
+  <!-- ****************************************************************** -->
+<def:WhereClauseDef OID="WC.ADRS.AVAL.BOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>BOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.CBOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>CBOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.CRSP">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>CRSP</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.DEATH">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>DEATH</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.LSTA">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>LSTA</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.MDIS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>MDIS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.OVR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>OVR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.PD">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>PD</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVAL.RSP">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>RSP</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.BOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>BOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.CBOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>CBOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.CRSP">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>CRSP</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.DEATH">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>DEATH</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.LSTA">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>LSTA</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.MDIS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>MDIS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.OVR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>OVR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.PD">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>PD</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADRS.AVALC.RSP">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADRS.PARAMCD" Comparator="EQ">
+<CheckValue>RSP</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVAL.OS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>OS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVAL.PFS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>PFS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVAL.DOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>DOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVALU.OS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>OS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVALU.PFS">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>PFS</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<def:WhereClauseDef OID="WC.ADTTE.AVALU.DOR">
+<RangeCheck SoftHard="Soft" def:ItemOID="IT.ADTTE.PARAMCD" Comparator="EQ">
+<CheckValue>DOR</CheckValue>
+</RangeCheck>
+</def:WhereClauseDef>
+<!-- ******************************************* -->
+<!-- ADSL             ItemGroupDef INFORMATION *** -->
+<!-- ******************************************* -->
+<ItemGroupDef OID="IG.ADSL"
+Domain="ADSL"
+Name="ADSL"
+Repeating="No"
+Purpose="Analysis"
+IsReferenceData="No"
+SASDatasetName="ADSL"
+def:Structure="ADSL - One record per subject"
+def:Class="Subject level analysis dataset"
+def:CommentOID="COM.ADSLNOTE"
+def:ArchiveLocationID="LF.ADSL">
+<Description>
+  <TranslatedText xml:lang="en">Subject Level Analysis Dataset</TranslatedText>
+</Description>
+<ItemRef ItemOID="IT.ADSL.STUDYID"
+OrderNumber="1"
+Mandatory="Yes"
+KeySequence="1"
+/>
+<ItemRef ItemOID="IT.ADSL.USUBJID"
+OrderNumber="2"
+Mandatory="Yes"
+KeySequence="2"
+/>
+<ItemRef ItemOID="IT.ADSL.SUBJID"
+OrderNumber="3"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFSTDTC"
+OrderNumber="4"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFENDTC"
+OrderNumber="5"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFXSTDTC"
+OrderNumber="6"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFXENDTC"
+OrderNumber="7"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFICDTC"
+OrderNumber="8"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RFPENDTC"
+OrderNumber="9"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DTHDTC"
+OrderNumber="10"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DTHFL"
+OrderNumber="11"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.SITEID"
+OrderNumber="12"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.BRTHDTC"
+OrderNumber="13"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.AGE"
+OrderNumber="14"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.AGEU"
+OrderNumber="15"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.SEX"
+OrderNumber="16"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RACE"
+OrderNumber="17"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ETHNIC"
+OrderNumber="18"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ARMCD"
+OrderNumber="19"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ARM"
+OrderNumber="20"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ACTARMCD"
+OrderNumber="21"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ACTARM"
+OrderNumber="22"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.COUNTRY"
+OrderNumber="23"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DMDTC"
+OrderNumber="24"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DMDY"
+OrderNumber="25"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ARMNRS"
+OrderNumber="26"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ACTARMUD"
+OrderNumber="27"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRT01P"
+OrderNumber="28"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRT01A"
+OrderNumber="29"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTSDTM"
+OrderNumber="30"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTSTMF"
+OrderNumber="31"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTEDTM"
+OrderNumber="32"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTETMF"
+OrderNumber="33"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTSDT"
+OrderNumber="34"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTEDT"
+OrderNumber="35"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.TRTDURD"
+OrderNumber="36"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.RANDDT"
+OrderNumber="37"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.EOSDT"
+OrderNumber="38"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.EOSSTT"
+OrderNumber="39"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DTHDT"
+OrderNumber="40"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.DTHDTF"
+OrderNumber="41"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.LSTALVDT"
+OrderNumber="42"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.SAFFL"
+OrderNumber="43"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.ITTFL"
+OrderNumber="44"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+<ItemRef ItemOID="IT.ADSL.AGEGR1"
+OrderNumber="45"
+Mandatory="No"
+MethodOID="MT.METHODADSL"
+/>
+ <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset   -->
+      <!-- **************************************************** -->
+<def:leaf ID="LF.ADSL" xlink:href="adsl.xpt">
+    <def:title>adsl.xpt </def:title>
+  </def:leaf>
+</ItemGroupDef>
+<!-- ******************************************* -->
+<!-- ADRS             ItemGroupDef INFORMATION *** -->
+<!-- ******************************************* -->
+<ItemGroupDef OID="IG.ADRS"
+Domain="ADRS"
+Name="ADRS"
+Repeating="Yes"
+Purpose="Analysis"
+IsReferenceData="No"
+SASDatasetName="ADRS"
+def:Structure="ADRS - One record per subject per response parameter and analysis sequence"
+def:Class="Basic data structure"
+def:CommentOID="COM.ADRSNOTE"
+def:ArchiveLocationID="LF.ADRS">
+<Description>
+  <TranslatedText xml:lang="en">Oncology Response Analysis Dataset</TranslatedText>
+</Description>
+<ItemRef ItemOID="IT.ADRS.STUDYID"
+OrderNumber="1"
+Mandatory="Yes"
+KeySequence="1"
+/>
+<ItemRef ItemOID="IT.ADRS.DOMAIN"
+OrderNumber="2"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.USUBJID"
+OrderNumber="3"
+Mandatory="Yes"
+KeySequence="2"
+/>
+<ItemRef ItemOID="IT.ADRS.RSSEQ"
+OrderNumber="4"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSLNKGRP"
+OrderNumber="5"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSTESTCD"
+OrderNumber="6"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSTEST"
+OrderNumber="7"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSCAT"
+OrderNumber="8"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSORRES"
+OrderNumber="9"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSSTRESC"
+OrderNumber="10"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSSTAT"
+OrderNumber="11"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSREASND"
+OrderNumber="12"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSEVAL"
+OrderNumber="13"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSEVALID"
+OrderNumber="14"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSACPTFL"
+OrderNumber="15"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.VISITNUM"
+OrderNumber="16"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.VISIT"
+OrderNumber="17"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSDTC"
+OrderNumber="18"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RSDY"
+OrderNumber="19"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.RANDDT"
+OrderNumber="20"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.PARAMCD"
+OrderNumber="21"
+Mandatory="Yes"
+KeySequence="3"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.PARAM"
+OrderNumber="22"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.PARCAT1"
+OrderNumber="23"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.PARCAT2"
+OrderNumber="24"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.PARCAT3"
+OrderNumber="25"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ADT"
+OrderNumber="26"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ADTF"
+OrderNumber="27"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.AVISIT"
+OrderNumber="28"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.AVALC"
+OrderNumber="29"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.AVAL"
+OrderNumber="30"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ANL01FL"
+OrderNumber="31"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ANL02FL"
+OrderNumber="32"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ASEQ"
+OrderNumber="33"
+Mandatory="Yes"
+KeySequence="4"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.TRT01P"
+OrderNumber="34"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.TRT01A"
+OrderNumber="35"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.AGE"
+OrderNumber="36"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.SEX"
+OrderNumber="37"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.ITTFL"
+OrderNumber="38"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+<ItemRef ItemOID="IT.ADRS.SAFFL"
+OrderNumber="39"
+Mandatory="No"
+MethodOID="MT.METHODADRS"
+/>
+ <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset   -->
+      <!-- **************************************************** -->
+<def:leaf ID="LF.ADRS" xlink:href="adrs.xpt">
+    <def:title>adrs.xpt </def:title>
+  </def:leaf>
+</ItemGroupDef>
+<!-- ******************************************* -->
+<!-- ADTTE             ItemGroupDef INFORMATION *** -->
+<!-- ******************************************* -->
+<ItemGroupDef OID="IG.ADTTE"
+Domain="ADTTE"
+Name="ADTTE"
+Repeating="Yes"
+Purpose="Analysis"
+IsReferenceData="No"
+SASDatasetName="ADTTE"
+def:Structure="ADTTE - One record per subject per time-to-event parameter"
+def:Class="Basic data structure"
+def:CommentOID="COM.ADTTENOTE"
+def:ArchiveLocationID="LF.ADTTE">
+<Description>
+  <TranslatedText xml:lang="en">Time-to-Event Analysis Dataset</TranslatedText>
+</Description>
+<ItemRef ItemOID="IT.ADTTE.STUDYID"
+OrderNumber="1"
+Mandatory="Yes"
+KeySequence="1"
+/>
+<ItemRef ItemOID="IT.ADTTE.USUBJID"
+OrderNumber="2"
+Mandatory="Yes"
+KeySequence="2"
+/>
+<ItemRef ItemOID="IT.ADTTE.ADT"
+OrderNumber="3"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.EVNTDESC"
+OrderNumber="4"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.SRCDOM"
+OrderNumber="5"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.SRCVAR"
+OrderNumber="6"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.SRCSEQ"
+OrderNumber="7"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.CNSR"
+OrderNumber="8"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.CNSDTDSC"
+OrderNumber="9"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.STARTDT"
+OrderNumber="10"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.PARAMCD"
+OrderNumber="11"
+Mandatory="Yes"
+KeySequence="3"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.PARAM"
+OrderNumber="12"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.AVAL"
+OrderNumber="13"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.AVALU"
+OrderNumber="14"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.ASEQ"
+OrderNumber="15"
+Mandatory="Yes"
+KeySequence="4"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.TRT01P"
+OrderNumber="16"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.TRT01A"
+OrderNumber="17"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.AGE"
+OrderNumber="18"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.AGEGR1"
+OrderNumber="19"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.SEX"
+OrderNumber="20"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.ITTFL"
+OrderNumber="21"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+<ItemRef ItemOID="IT.ADTTE.SAFFL"
+OrderNumber="22"
+Mandatory="No"
+MethodOID="MT.METHODADTTE"
+/>
+ <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset   -->
+      <!-- **************************************************** -->
+<def:leaf ID="LF.ADTTE" xlink:href="adtte.xpt">
+    <def:title>adtte.xpt </def:title>
+  </def:leaf>
+</ItemGroupDef>
+<!-- ************************************************************ -->
+  <!-- The details of each variable is here for all domains         -->
+  <!-- ************************************************************ -->
+<ItemDef OID="IT.ADSL.STUDYID"
+  Name="STUDYID"
+  SASFieldName="STUDYID"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.USUBJID"
+  Name="USUBJID"
+  SASFieldName="USUBJID"
+  DataType="text"
+  Length="11"
+  def:DisplayFormat="11"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.SUBJID"
+  Name="SUBJID"
+  SASFieldName="SUBJID"
+  DataType="text"
+  Length="4"
+  def:DisplayFormat="4"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Subject Identifier for the Study</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFSTDTC"
+  Name="RFSTDTC"
+  SASFieldName="RFSTDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Subject Reference Start Date/Time</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFENDTC"
+  Name="RFENDTC"
+  SASFieldName="RFENDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Subject Reference End Date/Time</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFXSTDTC"
+  Name="RFXSTDTC"
+  SASFieldName="RFXSTDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of First Study Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFXENDTC"
+  Name="RFXENDTC"
+  SASFieldName="RFXENDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Last Study Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFICDTC"
+  Name="RFICDTC"
+  SASFieldName="RFICDTC"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Informed Consent</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RFPENDTC"
+  Name="RFPENDTC"
+  SASFieldName="RFPENDTC"
+  DataType="text"
+  Length="16"
+  def:DisplayFormat="16"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of End of Participation</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DTHDTC"
+  Name="DTHDTC"
+  SASFieldName="DTHDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Death</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DTHFL"
+  Name="DTHFL"
+  SASFieldName="DTHFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Subject Death Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.SITEID"
+  Name="SITEID"
+  SASFieldName="SITEID"
+  DataType="text"
+  Length="3"
+  def:DisplayFormat="3"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Site Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.BRTHDTC"
+  Name="BRTHDTC"
+  SASFieldName="BRTHDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Birth</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.AGE"
+  Name="AGE"
+  SASFieldName="AGE"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Age</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.AGEU"
+  Name="AGEU"
+  SASFieldName="AGEU"
+  DataType="text"
+  Length="5"
+  def:DisplayFormat="5"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Age Units</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.SEX"
+  Name="SEX"
+  SASFieldName="SEX"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Sex</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RACE"
+  Name="RACE"
+  SASFieldName="RACE"
+  DataType="text"
+  Length="32"
+  def:DisplayFormat="32"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Race</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ETHNIC"
+  Name="ETHNIC"
+  SASFieldName="ETHNIC"
+  DataType="text"
+  Length="22"
+  def:DisplayFormat="22"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Ethnicity</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ARMCD"
+  Name="ARMCD"
+  SASFieldName="ARMCD"
+  DataType="text"
+  Length="6"
+  def:DisplayFormat="6"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Planned Arm Code</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ARM"
+  Name="ARM"
+  SASFieldName="ARM"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ACTARMCD"
+  Name="ACTARMCD"
+  SASFieldName="ACTARMCD"
+  DataType="text"
+  Length="6"
+  def:DisplayFormat="6"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Actual Arm Code</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ACTARM"
+  Name="ACTARM"
+  SASFieldName="ACTARM"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.COUNTRY"
+  Name="COUNTRY"
+  SASFieldName="COUNTRY"
+  DataType="text"
+  Length="3"
+  def:DisplayFormat="3"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Country</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DMDTC"
+  Name="DMDTC"
+  SASFieldName="DMDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Collection</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DMDY"
+  Name="DMDY"
+  SASFieldName="DMDY"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Day of Collection</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ARMNRS"
+  Name="ARMNRS"
+  SASFieldName="ARMNRS"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Reason Arm and/or Actual Arm is Null</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ACTARMUD"
+  Name="ACTARMUD"
+  SASFieldName="ACTARMUD"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Unplanned Actual Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRT01P"
+  Name="TRT01P"
+  SASFieldName="TRT01P"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRT01A"
+  Name="TRT01A"
+  SASFieldName="TRT01A"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTSDTM"
+  Name="TRTSDTM"
+  SASFieldName="TRTSDTM"
+  DataType="datetime"
+  Length="8"
+  def:DisplayFormat="DATETIME20."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Datetime of First Exposure to Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTSTMF"
+  Name="TRTSTMF"
+  SASFieldName="TRTSTMF"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Variable TRTSTMF</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTEDTM"
+  Name="TRTEDTM"
+  SASFieldName="TRTEDTM"
+  DataType="datetime"
+  Length="8"
+  def:DisplayFormat="DATETIME20."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Datetime of Last Exposure to Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTETMF"
+  Name="TRTETMF"
+  SASFieldName="TRTETMF"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Variable TRTETMF</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTSDT"
+  Name="TRTSDT"
+  SASFieldName="TRTSDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date of First Exposure to Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTEDT"
+  Name="TRTEDT"
+  SASFieldName="TRTEDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date of Last Exposure to Treatment</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.TRTDURD"
+  Name="TRTDURD"
+  SASFieldName="TRTDURD"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Total Treatment Duration in Days</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.RANDDT"
+  Name="RANDDT"
+  SASFieldName="RANDDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date of Randomization</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.EOSDT"
+  Name="EOSDT"
+  SASFieldName="EOSDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">End of Study Date</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.EOSSTT"
+  Name="EOSSTT"
+  SASFieldName="EOSSTT"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">End of Study Status</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DTHDT"
+  Name="DTHDT"
+  SASFieldName="DTHDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date of Death</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.DTHDTF"
+  Name="DTHDTF"
+  SASFieldName="DTHDTF"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Variable DTHDTF</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.LSTALVDT"
+  Name="LSTALVDT"
+  SASFieldName="LSTALVDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date Last Known Alive</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.SAFFL"
+  Name="SAFFL"
+  SASFieldName="SAFFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Safety Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.ITTFL"
+  Name="ITTFL"
+  SASFieldName="ITTFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Intent-to-Treat Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADSL.AGEGR1"
+  Name="AGEGR1"
+  SASFieldName="AGEGR1"
+  DataType="text"
+  Length="4"
+  def:DisplayFormat="4"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Pooled Age Group 1</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.STUDYID"
+  Name="STUDYID"
+  SASFieldName="STUDYID"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.DOMAIN"
+  Name="DOMAIN"
+  SASFieldName="DOMAIN"
+  DataType="text"
+  Length="2"
+  def:DisplayFormat="2"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.USUBJID"
+  Name="USUBJID"
+  SASFieldName="USUBJID"
+  DataType="text"
+  Length="11"
+  def:DisplayFormat="11"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSSEQ"
+  Name="RSSEQ"
+  SASFieldName="RSSEQ"
+  DataType="integer"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Source Response Sequence Number</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSLNKGRP"
+  Name="RSLNKGRP"
+  SASFieldName="RSLNKGRP"
+  DataType="text"
+  Length="2"
+  def:DisplayFormat="2"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Response Link Group</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSTESTCD"
+  Name="RSTESTCD"
+  SASFieldName="RSTESTCD"
+  DataType="text"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Response Test Short Name</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSTEST"
+  Name="RSTEST"
+  SASFieldName="RSTEST"
+  DataType="text"
+  Length="16"
+  def:DisplayFormat="16"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Response Test Name</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSCAT"
+  Name="RSCAT"
+  SASFieldName="RSCAT"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Category of Response</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSORRES"
+  Name="RSORRES"
+  SASFieldName="RSORRES"
+  DataType="text"
+  Length="5"
+  def:DisplayFormat="5"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Result or Finding in Original Units</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSSTRESC"
+  Name="RSSTRESC"
+  SASFieldName="RSSTRESC"
+  DataType="text"
+  Length="5"
+  def:DisplayFormat="5"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Character Result or Finding in Standard</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSSTAT"
+  Name="RSSTAT"
+  SASFieldName="RSSTAT"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Completion Status</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSREASND"
+  Name="RSREASND"
+  SASFieldName="RSREASND"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Reason Result or Finding Not Done</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSEVAL"
+  Name="RSEVAL"
+  SASFieldName="RSEVAL"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Evaluator</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSEVALID"
+  Name="RSEVALID"
+  SASFieldName="RSEVALID"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Evaluator Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSACPTFL"
+  Name="RSACPTFL"
+  SASFieldName="RSACPTFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Accepted Record Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.VISITNUM"
+  Name="VISITNUM"
+  SASFieldName="VISITNUM"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Visit Number</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.VISIT"
+  Name="VISIT"
+  SASFieldName="VISIT"
+  DataType="text"
+  Length="15"
+  def:DisplayFormat="15"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Visit Name</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSDTC"
+  Name="RSDTC"
+  SASFieldName="RSDTC"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date/Time of Response Collection</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RSDY"
+  Name="RSDY"
+  SASFieldName="RSDY"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Day of Response Collection</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.RANDDT"
+  Name="RANDDT"
+  SASFieldName="RANDDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Date of Randomization</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.PARAMCD"
+  Name="PARAMCD"
+  SASFieldName="PARAMCD"
+  DataType="text"
+  Length="5"
+  def:DisplayFormat="5"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter Code</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.PARAM"
+  Name="PARAM"
+  SASFieldName="PARAM"
+  DataType="text"
+  Length="52"
+  def:DisplayFormat="52"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.PARCAT1"
+  Name="PARCAT1"
+  SASFieldName="PARCAT1"
+  DataType="text"
+  Length="15"
+  def:DisplayFormat="15"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter Category 1</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.PARCAT2"
+  Name="PARCAT2"
+  SASFieldName="PARCAT2"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter Category 2</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.PARCAT3"
+  Name="PARCAT3"
+  SASFieldName="PARCAT3"
+  DataType="text"
+  Length="10"
+  def:DisplayFormat="10"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter Category 3</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ADT"
+  Name="ADT"
+  SASFieldName="ADT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Date</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ADTF"
+  Name="ADTF"
+  SASFieldName="ADTF"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Date Imputation Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.AVISIT"
+  Name="AVISIT"
+  SASFieldName="AVISIT"
+  DataType="text"
+  Length="15"
+  def:DisplayFormat="15"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Variable AVISIT</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.AVALC"
+  Name="AVALC"
+  SASFieldName="AVALC"
+  DataType="text"
+  Length="7"
+  def:DisplayFormat="7"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.BOR" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.CBOR" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.CRSP" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.DEATH" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.LSTA" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.MDIS" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.OVR" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.PD" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVALC.RSP" Name="AVALC" SASFieldName="AVALC"
+   DataType="text" Length="7">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Character</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.AVAL"
+  Name="AVAL"
+  SASFieldName="AVAL"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.BOR" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.CBOR" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.CRSP" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.DEATH" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.LSTA" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.MDIS" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.OVR" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.PD" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADRS.AVAL.RSP" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ANL01FL"
+  Name="ANL01FL"
+  SASFieldName="ANL01FL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Record Flag 01</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ANL02FL"
+  Name="ANL02FL"
+  SASFieldName="ANL02FL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Record Flag 02</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ASEQ"
+  Name="ASEQ"
+  SASFieldName="ASEQ"
+  DataType="integer"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Sequence Number</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.TRT01P"
+  Name="TRT01P"
+  SASFieldName="TRT01P"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.TRT01A"
+  Name="TRT01A"
+  SASFieldName="TRT01A"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.AGE"
+  Name="AGE"
+  SASFieldName="AGE"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Age</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.SEX"
+  Name="SEX"
+  SASFieldName="SEX"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Sex</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.ITTFL"
+  Name="ITTFL"
+  SASFieldName="ITTFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Intent-to-Treat Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADRS.SAFFL"
+  Name="SAFFL"
+  SASFieldName="SAFFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Safety Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.STUDYID"
+  Name="STUDYID"
+  SASFieldName="STUDYID"
+  DataType="text"
+  Length="12"
+  def:DisplayFormat="12"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.USUBJID"
+  Name="USUBJID"
+  SASFieldName="USUBJID"
+  DataType="text"
+  Length="11"
+  def:DisplayFormat="11"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+  </Description>
+  <def:Origin Type="Predecessor">
+    <Description>
+  <TranslatedText xml:lang="en">DM</TranslatedText>
+</Description>
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.ADT"
+  Name="ADT"
+  SASFieldName="ADT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Date</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.EVNTDESC"
+  Name="EVNTDESC"
+  SASFieldName="EVNTDESC"
+  DataType="text"
+  Length="21"
+  def:DisplayFormat="21"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Event Description</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.SRCDOM"
+  Name="SRCDOM"
+  SASFieldName="SRCDOM"
+  DataType="text"
+  Length="4"
+  def:DisplayFormat="4"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Source Domain</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.SRCVAR"
+  Name="SRCVAR"
+  SASFieldName="SRCVAR"
+  DataType="text"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Source Variable</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.SRCSEQ"
+  Name="SRCSEQ"
+  SASFieldName="SRCSEQ"
+  DataType="integer"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Source Sequence Number</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.CNSR"
+  Name="CNSR"
+  SASFieldName="CNSR"
+  DataType="integer"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Censoring Indicator</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.CNSDTDSC"
+  Name="CNSDTDSC"
+  SASFieldName="CNSDTDSC"
+  DataType="text"
+  Length="21"
+  def:DisplayFormat="21"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Censoring Date Description</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.STARTDT"
+  Name="STARTDT"
+  SASFieldName="STARTDT"
+  DataType="date"
+  Length="8"
+  def:DisplayFormat="DATE9."
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Time-to-Event Analysis Start Date</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.PARAMCD"
+  Name="PARAMCD"
+  SASFieldName="PARAMCD"
+  DataType="text"
+  Length="3"
+  def:DisplayFormat="3"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter Code</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.PARAM"
+  Name="PARAM"
+  SASFieldName="PARAM"
+  DataType="text"
+  Length="25"
+  def:DisplayFormat="25"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Parameter</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.AVAL"
+  Name="AVAL"
+  SASFieldName="AVAL"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVAL.OS" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVAL.PFS" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVAL.DOR" Name="AVAL" SASFieldName="AVAL"
+   DataType="float" Length="8">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.AVALU"
+  Name="AVALU"
+  SASFieldName="AVALU"
+  DataType="text"
+  Length="4"
+  def:DisplayFormat="4"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Value Unit</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVALU.OS" Name="AVALU" SASFieldName="AVALU"
+   DataType="text" Length="4">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Unit</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVALU.PFS" Name="AVALU" SASFieldName="AVALU"
+   DataType="text" Length="4">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Unit</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+<ItemDef OID="IT.ADTTE.AVALU.DOR" Name="AVALU" SASFieldName="AVALU"
+   DataType="text" Length="4">
+  <Description>
+    <TranslatedText xml:lang="en">Analysis Value Unit</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived"/>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.ASEQ"
+  Name="ASEQ"
+  SASFieldName="ASEQ"
+  DataType="integer"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Analysis Sequence Number</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.TRT01P"
+  Name="TRT01P"
+  SASFieldName="TRT01P"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.TRT01A"
+  Name="TRT01A"
+  SASFieldName="TRT01A"
+  DataType="text"
+  Length="20"
+  def:DisplayFormat="20"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.AGE"
+  Name="AGE"
+  SASFieldName="AGE"
+  DataType="float"
+  Length="8"
+  def:DisplayFormat="8"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Age</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.AGEGR1"
+  Name="AGEGR1"
+  SASFieldName="AGEGR1"
+  DataType="text"
+  Length="4"
+  def:DisplayFormat="4"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Pooled Age Group 1</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.SEX"
+  Name="SEX"
+  SASFieldName="SEX"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Sex</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.ITTFL"
+  Name="ITTFL"
+  SASFieldName="ITTFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Intent-to-Treat Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+<ItemDef OID="IT.ADTTE.SAFFL"
+  Name="SAFFL"
+  SASFieldName="SAFFL"
+  DataType="text"
+  Length="1"
+  def:DisplayFormat="1"
+  
+  >
+  <Description>
+      <TranslatedText xml:lang="en">Safety Population Flag</TranslatedText>
+  </Description>
+  <def:Origin Type="Derived">
+    
+  </def:Origin>
+</ItemDef>
+
+  <!-- ************************************************************ -->
+  <!-- Codelists are presented below                                -->
+  <!-- ************************************************************ -->
+  <!-- ******************************************* -->
+  <!-- COMPUTATIONAL METHOD INFORMATION        *** -->
+  <!-- ******************************************* -->
+<MethodDef OID="MT.METHODADSL" Name="Subject Level Analysis Dataset derivations" Type="Computation">
+  <Description>
+    <TranslatedText xml:lang="en">Derived by the documented R pipeline in R/adsl.R. Review the study-specific assumptions in README.md.</TranslatedText>
+  </Description>
+</MethodDef>
+<MethodDef OID="MT.METHODADRS" Name="Oncology Response Analysis Dataset derivations" Type="Computation">
+  <Description>
+    <TranslatedText xml:lang="en">Derived by the documented R pipeline in R/adrs.R. Review the study-specific assumptions in README.md.</TranslatedText>
+  </Description>
+</MethodDef>
+<MethodDef OID="MT.METHODADTTE" Name="Time-to-Event Analysis Dataset derivations" Type="Computation">
+  <Description>
+    <TranslatedText xml:lang="en">Derived by the documented R pipeline in R/adtte.R. Review the study-specific assumptions in README.md.</TranslatedText>
+  </Description>
+</MethodDef>
+
+
+  <!-- ******************************** -->
+  <!-- COMMENTS DEFINITION SECTION      -->
+  <!-- ******************************** -->
+<def:CommentDef OID="COM.ADSLNOTE">
+  <Description>
+    <TranslatedText xml:lang="en">Demonstration dataset derived by the example R pipeline; review study-specific assumptions before reuse.</TranslatedText>
+  </Description>
+</def:CommentDef>
+<def:CommentDef OID="COM.ADRSNOTE">
+  <Description>
+    <TranslatedText xml:lang="en">Demonstration dataset derived by the example R pipeline; review study-specific assumptions before reuse.</TranslatedText>
+  </Description>
+</def:CommentDef>
+<def:CommentDef OID="COM.ADTTENOTE">
+  <Description>
+    <TranslatedText xml:lang="en">Demonstration dataset derived by the example R pipeline; review study-specific assumptions before reuse.</TranslatedText>
+  </Description>
+</def:CommentDef>
+</MetaDataVersion>
+</Study>
+</ODM>

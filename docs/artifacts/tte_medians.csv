@@ -1,0 +1,10 @@
+"PARAMCD","TRT01P","N","events","median_days","lcl_95","ucl_95"
+"DOR","Placebo",16,12,99,78,NA
+"DOR","Xanomeline High Dose",18,9,85,43,NA
+"DOR","Xanomeline Low Dose",18,8,85,44,NA
+"OS","Placebo",86,2,NA,NA,NA
+"OS","Xanomeline High Dose",84,0,NA,NA,NA
+"OS","Xanomeline Low Dose",84,1,NA,NA,NA
+"PFS","Placebo",86,69,44,43,48
+"PFS","Xanomeline High Dose",84,54,46,44,49
+"PFS","Xanomeline Low Dose",84,53,46,44,59

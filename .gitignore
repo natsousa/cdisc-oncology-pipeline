@@ -1,0 +1,7 @@
+output/
+data/sdtm/*
+!data/sdtm/.gitkeep
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/

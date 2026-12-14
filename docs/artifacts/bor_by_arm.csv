@@ -1,0 +1,22 @@
+"TRT01P","AVALC","n","pct"
+"Placebo","CR",6,7
+"Placebo","PR",10,11.6
+"Placebo","SD",6,7
+"Placebo","NON-CR/NON-PD",0,0
+"Placebo","PD",53,61.6
+"Placebo","NE",0,0
+"Placebo","MISSING",11,12.8
+"Xanomeline High Dose","CR",2,2.4
+"Xanomeline High Dose","PR",16,19
+"Xanomeline High Dose","SD",3,3.6
+"Xanomeline High Dose","NON-CR/NON-PD",0,0
+"Xanomeline High Dose","PD",44,52.4
+"Xanomeline High Dose","NE",0,0
+"Xanomeline High Dose","MISSING",19,22.6
+"Xanomeline Low Dose","CR",7,8.3
+"Xanomeline Low Dose","PR",11,13.1
+"Xanomeline Low Dose","SD",3,3.6
+"Xanomeline Low Dose","NON-CR/NON-PD",0,0
+"Xanomeline Low Dose","PD",43,51.2
+"Xanomeline Low Dose","NE",1,1.2
+"Xanomeline Low Dose","MISSING",19,22.6

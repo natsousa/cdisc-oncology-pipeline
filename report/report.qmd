@@ -1,0 +1,104 @@
+---
+title: "Oncology SDTM to ADaM Demonstration"
+subtitle: "Reproducible quality checks, analysis datasets, and clinical outputs"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+params:
+  artifact_dir: artifacts
+---
+
+```{r}
+artifacts <- params$artifact_dir
+qc <- read.csv(file.path(artifacts, "sdtm_checks_summary.csv"), stringsAsFactors = FALSE)
+```
+
+## Important interpretation note
+
+This is a **software demonstration**, not a clinical study report. The bundled
+example combines public CDISC pilot SDTM data with oncology RECIST response
+domains from `pharmaversesdtm`; the underlying pilot demographics and adverse
+events are not an oncology cohort. The tables and estimates must not be used for
+clinical interpretation.
+
+The generated RTF tables, define.xml and HTML report are examples of a
+reproducible programming workflow. They are not validated submission deliverables.
+
+## SDTM quality checks
+
+The `sdtmchecks` package ran the selected general and oncology checks. Some
+checks may fail or be marked not run because the public example combines
+different example domains and does not include every SDTM domain.
+
+```{r}
+knitr::kable(
+  as.data.frame(table(Status = qc$status)),
+  caption = "SDTM check outcomes"
+)
+```
+
+See the [full check workbook](artifacts/sdtm_checks_report.xlsx) and
+[CSV summary](artifacts/sdtm_checks_summary.csv).
+
+## ADaM and analysis summaries
+
+The pipeline derives ADSL, ADRS and ADTTE, then summarizes response and
+time-to-event endpoints.
+
+```{r}
+bor <- read.csv(file.path(artifacts, "bor_by_arm.csv"), stringsAsFactors = FALSE)
+orr <- read.csv(file.path(artifacts, "orr_by_arm.csv"), stringsAsFactors = FALSE)
+tte <- read.csv(file.path(artifacts, "tte_medians.csv"), stringsAsFactors = FALSE)
+knitr::kable(bor, caption = "Best overall response by treatment arm")
+knitr::kable(orr, caption = "Objective and confirmed response summaries")
+knitr::kable(tte, caption = "Time-to-event summaries (days)")
+```
+
+```{r}
+knitr::include_graphics(file.path(artifacts, "km_pfs.png"))
+```
+
+```{r}
+knitr::include_graphics(file.path(artifacts, "km_os.png"))
+```
+
+## TLF outputs
+
+The RTF files are generated from `rtables` layouts, `tern` analysis helpers and
+the `r2rtf` renderer.
+
+```{r}
+tlf_files <- list.files(artifacts, pattern = "\\.rtf$", full.names = FALSE)
+```
+
+```{r, results='asis'}
+for (file in tlf_files) {
+  cat(sprintf("- [%s](artifacts/%s)\n", file, file))
+}
+```
+
+## Metadata and validation
+
+- [ADaM define.xml](artifacts/define.adam.xml)
+- [define.xml HTML rendering](artifacts/define.adam.html)
+- [defineR conformance report](artifacts/check.adam.html)
+- [ADaM Reviewer’s Guide](artifacts/ADRG.md)
+
+The metadata workbook is [specs/adam_spec.xlsx](../specs/adam_spec.xlsx). Review
+its variable labels, origins, keys, lengths, controlled terminology and
+computational methods against the study protocol and SAP before adapting this
+example. Pinnacle 21 Community validation is a separate manual validation step.
+
+## Reproducibility
+
+Run `Rscript install.R`, then `Rscript run_pipeline.R`. The workflow publishes
+only the bundled public example; reports generated from user-supplied SDTM files
+are written under `output/report/` and are not copied to the Pages site.
