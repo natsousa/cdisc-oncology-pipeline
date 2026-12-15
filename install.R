@@ -4,4 +4,17 @@ pkgs <- c(
   "xportr", "defineR", "tern", "rtables", "formatters", "r2rtf", "quarto"
 )
 missing <- setdiff(pkgs, rownames(installed.packages()))
-if (length(missing)) install.packages(missing, repos = "https://cloud.r-project.org")
+repos <- c(
+  pharmaverse = "https://pharmaverse.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"
+)
+if (length(missing)) install.packages(missing, repos = repos)
+
+still_missing <- setdiff(pkgs, rownames(installed.packages()))
+if (length(still_missing)) {
+  stop(
+    "Failed to install required R packages: ",
+    paste(still_missing, collapse = ", "),
+    call. = FALSE
+  )
+}

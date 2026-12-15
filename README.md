@@ -33,6 +33,10 @@ Rscript run_pipeline.R   # run on the bundled example data
 Rscript tests/testthat.R # run tests
 ```
 
+The installer gets Pharmaverse packages from Pharmaverse R-universe and other
+dependencies from CRAN. The GitHub Pages workflow also installs the Ubuntu
+system libraries required to compile their native R dependencies.
+
 ## Using your own SDTM
 
 Put one file per domain in `data/sdtm/` named `<domain>.xpt`, `.sas7bdat` or
